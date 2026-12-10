@@ -1,0 +1,5652 @@
+{
+  "pageData": {
+    "version": 1,
+    "componentDefinitions": {
+      "version": 2,
+      "importFiles": [],
+      "localComponentDefinitions": [
+        {
+          "key": "sliderWithFocus",
+          "value": {
+            "version": 2,
+            "actions": [
+              {
+                "version": 1,
+                "onAction": "Mouse Down",
+                "handler": "Q-Link",
+                "handleName": "Data",
+                "additionalData": ""
+              },
+              {
+                "version": 1,
+                "onAction": "Double Click",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay"
+              },
+              {
+                "version": 1,
+                "onAction": "Enter Pressed",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay"
+              }
+            ],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": false,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "focus",
+                  "type": "Focus",
+                  "data": {
+                    "version": 1,
+                    "backgroundColour": "19ffffff",
+                    "outlineColour": "ffe6e6e6",
+                    "backgroundInset": 4.0,
+                    "outlineThickness": 1.0
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "WhenFocussed",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 278 107"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "slider",
+                  "type": "Slider",
+                  "data": {
+                    "version": 1,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "15 15 248 77"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "knobBi",
+          "value": {
+            "version": 2,
+            "actions": [
+              {
+                "version": 1,
+                "onAction": "Mouse Down",
+                "handler": "Q-Link",
+                "handleName": "Data",
+                "additionalData": ""
+              },
+              {
+                "version": 1,
+                "onAction": "Double Click",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay bipolar"
+              },
+              {
+                "version": 1,
+                "onAction": "Enter Pressed",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay bipolar"
+              }
+            ],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": false,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "focus",
+                  "type": "Focus",
+                  "data": {
+                    "version": 1,
+                    "backgroundColour": "19ffffff",
+                    "outlineColour": "ffe6e6e6",
+                    "backgroundInset": 4.0,
+                    "outlineThickness": 1.0
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "WhenFocussed",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 224 234"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "knob",
+                  "type": "Knob",
+                  "data": {
+                    "version": 2,
+                    "knobType": "FilmStrip",
+                    "filmStrip": "knob_bi.png",
+                    "numFrames": 127,
+                    "invert": false,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "44 42 135 135"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "name",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 24.0
+                      },
+                      "colour": "ff8a8a8a",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Name",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "4 6 216 30"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "value",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 26.0
+                      },
+                      "colour": "ffe6e6e6",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Value",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "4 184 216 34"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "knobUni",
+          "value": {
+            "version": 2,
+            "actions": [
+              {
+                "version": 1,
+                "onAction": "Mouse Down",
+                "handler": "Q-Link",
+                "handleName": "Data",
+                "additionalData": ""
+              },
+              {
+                "version": 1,
+                "onAction": "Double Click",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay"
+              },
+              {
+                "version": 1,
+                "onAction": "Enter Pressed",
+                "handler": "Show Overlay",
+                "handleName": "Data",
+                "additionalData": "knob overlay"
+              }
+            ],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": false,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "focus",
+                  "type": "Focus",
+                  "data": {
+                    "version": 1,
+                    "backgroundColour": "19ffffff",
+                    "outlineColour": "ffe6e6e6",
+                    "backgroundInset": 4.0,
+                    "outlineThickness": 1.0
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "WhenFocussed",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 224 234"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "knob",
+                  "type": "Knob",
+                  "data": {
+                    "version": 2,
+                    "knobType": "FilmStrip",
+                    "filmStrip": "knob_uni.png",
+                    "numFrames": 127,
+                    "invert": false,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "44 42 135 135"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "name",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 24.0
+                      },
+                      "colour": "ff8a8a8a",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Name",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "4 6 216 30"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "value",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 26.0
+                      },
+                      "colour": "ffe6e6e6",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Value",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "4 184 216 34"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "knob overlay",
+          "value": {
+            "version": 2,
+            "actions": [],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": true,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "overlay",
+                  "type": "KnobOverlay",
+                  "data": {
+                    "version": 1,
+                    "actions": [
+                      {
+                        "version": 1,
+                        "onAction": "Focus Lost",
+                        "handler": "Focus Lost",
+                        "handleName": "Focus Lost",
+                        "additionalData": ""
+                      }
+                    ],
+                    "overlayType": "Knob With Header",
+                    "scaleType": "Linear",
+                    "polarityType": "Unipolar",
+                    "showMinusSign": true,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 1280 800"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "knob overlay bipolar",
+          "value": {
+            "version": 2,
+            "actions": [],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": true,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "overlay",
+                  "type": "KnobOverlay",
+                  "data": {
+                    "version": 1,
+                    "actions": [
+                      {
+                        "version": 1,
+                        "onAction": "Focus Lost",
+                        "handler": "Focus Lost",
+                        "handleName": "Focus Lost",
+                        "additionalData": ""
+                      }
+                    ],
+                    "overlayType": "Knob With Header",
+                    "scaleType": "Linear",
+                    "polarityType": "Bipolar",
+                    "showMinusSign": true,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 1280 800"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "menu overlay",
+          "value": {
+            "version": 2,
+            "actions": [],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "ff141414",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": true,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "overlay",
+                  "type": "MenuOverlay",
+                  "data": {
+                    "version": 1,
+                    "actions": [
+                      {
+                        "version": 1,
+                        "onAction": "Focus Lost",
+                        "handler": "Focus Lost",
+                        "handleName": "Focus Lost",
+                        "additionalData": ""
+                      }
+                    ],
+                    "withNumbers": false,
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 1280 800"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "touchShield",
+          "value": {
+            "version": 2,
+            "actions": [],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": false,
+            "disableCoarseDataWheel": false,
+            "componentsData": []
+          }
+        },
+        {
+          "key": "octSelector",
+          "value": {
+            "version": 2,
+            "actions": [],
+            "backgroundData": {
+              "version": 1,
+              "focussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              },
+              "unfocussed": {
+                "version": 1,
+                "colour": "00000000",
+                "image": ""
+              }
+            },
+            "ignoreMousePresses": false,
+            "disableCoarseDataWheel": false,
+            "componentsData": [
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "focus",
+                  "type": "Focus",
+                  "data": {
+                    "version": 1,
+                    "backgroundColour": "19ffffff",
+                    "outlineColour": "ffe6e6e6",
+                    "backgroundInset": 4.0,
+                    "outlineThickness": 1.0
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "WhenFocussed",
+                  "boundsType": "Absolute",
+                  "bounds": "0 0 224 234"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "name",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 24.0
+                      },
+                      "colour": "ff8a8a8a",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Name",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "4 6 216 30"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "pillBg",
+                  "type": "Image",
+                  "data": {
+                    "version": 2,
+                    "imageType": "Regular",
+                    "colour": "0",
+                    "image": "oct_pill.png"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "2 86 220 46"
+                }
+              },
+              {
+                "version": 2,
+                "componentData": {
+                  "version": 1,
+                  "name": "value",
+                  "type": "Label",
+                  "data": {
+                    "version": 1,
+                    "textStyle": {
+                      "version": 1,
+                      "font": {
+                        "version": 1,
+                        "name": "Titillium Web",
+                        "style": "Regular",
+                        "height": 24.0
+                      },
+                      "colour": "ffe6e6e6",
+                      "justification": "horizontallyCentred verticallyCentred",
+                      "case": "Original"
+                    },
+                    "type": "Value",
+                    "handleName": "Data"
+                  }
+                },
+                "handle remapping": {
+                  "version": 1,
+                  "map": []
+                },
+                "bounds": {
+                  "version": 1,
+                  "acceptsHWFocus": "No",
+                  "showWhenDataModelInvalid": "Show",
+                  "whenVisible": "Always",
+                  "boundsType": "Absolute",
+                  "bounds": "36 86 152 46"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "replacementStrings": [],
+    "info": {
+      "version": 1,
+      "type": "CompleteDescription"
+    },
+    "tabs": [
+      {
+        "version": 1,
+        "tabName": "SHAPER",
+        "fnKeyIndex": 0,
+        "fnKeySubIndex": 0,
+        "componentDefinition": {
+          "version": 2,
+          "actions": [],
+          "backgroundData": {
+            "version": 1,
+            "focussed": {
+              "version": 1,
+              "colour": "00000000",
+              "image": "bg_subbloom.png"
+            },
+            "unfocussed": {
+              "version": 1,
+              "colour": "00000000",
+              "image": "bg_subbloom.png"
+            }
+          },
+          "ignoreMousePresses": false,
+          "disableCoarseDataWheel": false,
+          "componentsData": [
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 01",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 69"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "72 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 02",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 70"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "90 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 03",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 71"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "108 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 04",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 72"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "127 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 05",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 73"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "145 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 06",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 74"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "163 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 07",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 75"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "181 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 08",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 76"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "199 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 09",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 77"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "218 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 10",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 78"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "236 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 11",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 79"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "254 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 12",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 80"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "272 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 13",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 81"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "290 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 14",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 82"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "308 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 15",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 83"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "327 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 16",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 84"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "345 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 17",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 85"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "363 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 18",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 86"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "381 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 19",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 87"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "399 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 20",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 88"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "418 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 21",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 89"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "436 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 22",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 90"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "454 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 23",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 91"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "472 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 24",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 92"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "490 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 25",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 93"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "508 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 26",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 94"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "527 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 27",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 95"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "545 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 28",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 96"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "563 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 29",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 97"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "581 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 30",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 98"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "599 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 31",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 99"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "618 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 32",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 100"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "636 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 33",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 101"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "654 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 34",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 102"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "672 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 35",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 103"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "690 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 36",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 104"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "709 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 37",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 105"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "727 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 38",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 106"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "745 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 39",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 107"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "763 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 40",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 108"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "781 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 41",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 109"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "800 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 42",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 110"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "818 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 43",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 111"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "836 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 44",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 112"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "854 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 45",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 113"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "872 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 46",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 114"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "890 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 47",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 115"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "909 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 48",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 116"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "927 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 49",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 117"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "945 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 50",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 118"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "963 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 51",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 119"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "981 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 52",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 120"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1000 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 53",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 121"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1018 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 54",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 122"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1036 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 55",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 123"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1054 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 56",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 124"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1072 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 57",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 125"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1090 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 58",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 126"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1109 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 59",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 127"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1127 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 60",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 128"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1145 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 61",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 129"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1163 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 62",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 130"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1181 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 63",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 131"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1200 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "orig 64",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "sp_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "sp_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 132"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1218 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 01",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 5"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "72 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 02",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 6"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "90 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 03",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 7"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "108 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 04",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 8"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "127 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 05",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 9"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "145 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 06",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 10"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "163 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 07",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 11"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "181 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 08",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 12"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "199 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 09",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 13"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "218 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 10",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 14"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "236 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 11",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 15"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "254 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 12",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 16"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "272 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 13",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 17"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "290 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 14",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 18"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "308 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 15",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 19"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "327 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 16",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 20"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "345 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 17",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 21"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "363 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 18",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 22"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "381 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 19",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 23"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "399 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 20",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 24"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "418 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 21",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 25"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "436 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 22",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 26"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "454 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 23",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 27"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "472 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 24",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 28"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "490 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 25",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 29"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "508 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 26",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 30"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "527 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 27",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 31"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "545 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 28",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 32"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "563 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 29",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 33"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "581 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 30",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 34"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "599 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 31",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 35"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "618 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 32",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 36"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "636 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 33",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 37"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "654 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 34",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 38"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "672 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 35",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 39"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "690 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 36",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 40"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "709 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 37",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 41"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "727 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 38",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 42"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "745 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 39",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 43"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "763 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 40",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 44"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "781 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 41",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 45"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "800 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 42",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 46"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "818 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 43",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 47"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "836 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 44",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 48"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "854 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 45",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 49"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "872 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 46",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 50"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "890 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 47",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 51"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "909 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 48",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 52"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "927 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 49",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 53"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "945 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 50",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 54"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "963 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 51",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 55"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "981 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 52",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 56"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1000 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 53",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 57"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1018 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 54",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 58"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1036 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 55",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 59"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1054 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 56",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 60"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1072 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 57",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 61"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1090 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 58",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 62"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1109 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 59",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 63"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1127 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 60",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 64"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1145 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 61",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 65"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1163 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 62",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 66"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1181 32 19 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 63",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 67"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1200 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "wave 64",
+                "type": "Slider",
+                "data": {
+                  "version": 4,
+                  "sliderType": "TrackAndThumb",
+                  "direction": "Vertical",
+                  "thumbImage": "cv_cap.png",
+                  "thumbTrackVisible": false,
+                  "revealedImage": "cv_fill.png",
+                  "revealType": "Bipolar",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 68"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1218 32 18 286"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "srcLabel",
+                "type": "Label",
+                "data": {
+                  "version": 1,
+                  "textStyle": {
+                    "version": 1,
+                    "font": {
+                      "version": 1,
+                      "name": "Titillium Web",
+                      "style": "Regular",
+                      "height": 24.0
+                    },
+                    "colour": "ff73ff5f",
+                    "justification": "left",
+                    "case": "Original"
+                  },
+                  "type": "Value",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 133"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "72 18 320 28"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "subLabel",
+                "type": "Label",
+                "data": {
+                  "version": 1,
+                  "textStyle": {
+                    "version": 1,
+                    "font": {
+                      "version": 1,
+                      "name": "Titillium Web",
+                      "style": "Regular",
+                      "height": 24.0
+                    },
+                    "colour": "ffb955ff",
+                    "justification": "right",
+                    "case": "Original"
+                  },
+                  "type": "Value",
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 134"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "876 18 360 28"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "touchShield",
+                "type": "touchShield",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": []
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "24 16 1232 318"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "Source",
+                "type": "knobUni",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 0"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "Yes",
+                "showWhenDataModelInvalid": "Hide",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "24 366 224 234"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "Sub Level",
+                "type": "knobUni",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 1"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "Yes",
+                "showWhenDataModelInvalid": "Hide",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "276 366 224 234"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "OCTAVE",
+                "type": "octSelector",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 2"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "528 366 224 234"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "Original",
+                "type": "knobUni",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 3"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "Yes",
+                "showWhenDataModelInvalid": "Hide",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "780 366 224 234"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "Output",
+                "type": "knobBi",
+                "data": {
+                  "version": 1,
+                  "handleName": "Data"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 4"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "Yes",
+                "showWhenDataModelInvalid": "Hide",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "1032 366 224 234"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "octPrevBtn",
+                "type": "Button",
+                "data": {
+                  "version": 2,
+                  "onImage": "oct_hit.png",
+                  "offImage": "oct_hit.png",
+                  "buttonId": 1,
+                  "numButtonsInGroup": 1,
+                  "handleName": "Data",
+                  "gestureBehaviour": "Instant"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 135"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "530 452 110 46"
+              }
+            },
+            {
+              "version": 2,
+              "componentData": {
+                "version": 1,
+                "name": "octNextBtn",
+                "type": "Button",
+                "data": {
+                  "version": 2,
+                  "onImage": "oct_hit.png",
+                  "offImage": "oct_hit.png",
+                  "buttonId": 1,
+                  "numButtonsInGroup": 1,
+                  "handleName": "Data",
+                  "gestureBehaviour": "Instant"
+                }
+              },
+              "handle remapping": {
+                "version": 1,
+                "map": [
+                  {
+                    "key": "Data",
+                    "value": "Parameter 136"
+                  }
+                ]
+              },
+              "bounds": {
+                "version": 1,
+                "acceptsHWFocus": "No",
+                "showWhenDataModelInvalid": "Show",
+                "whenVisible": "Always",
+                "boundsType": "Absolute",
+                "bounds": "640 452 110 46"
+              }
+            }
+          ]
+        },
+        "qlinkBoundsData": [
+          "18 360 996 246",
+          "1026 360 236 246"
+        ],
+        "name": "SUB BLOOM"
+      }
+    ]
+  }
+}
