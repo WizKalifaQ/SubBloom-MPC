@@ -1,4 +1,4 @@
-﻿# SubBloom — Octave Subharmonic Generator for Akai MPC
+# SubBloom — Octave Subharmonic Generator for Akai MPC
 
 **SubBloom** is a standalone VST2 subharmonic effect plugin built for **Akai MPC** hardware (MPC Live, MPC Live II, MPC One, MPC One+, MPC X, MPC Key 61, MPC Key 37, Force, MPC Live III, MPC XL).
 
@@ -16,10 +16,10 @@ It tracks incoming low-end frequencies in real time and synthesizes phase-locked
 
 > **Requirement:** MPC OS **3.10.1** or later with **External Plugin Support** enabled (`Preferences → Enhancements (Beta) → Enable Enhancements` & `External Plugin Support`).
 
-1. Download **`subbloom-1.0.0-mpc.zip`** from the **[Releases](https://github.com)** page.
+1. Download **`subbloom-1.0.0-mpc-sdk.zip`** from the **[Releases](https://github.com)** page.
 2. Extract the archive on your computer.
-3. Copy the **`DLK - VST - SubBloom`** folder into **`VST2 Plugins`** on your MPC SD card, USB drive, or internal SSD.
-4. Restart your MPC and load **SubBloom** (under **DLK** in *External Plugins*) on any Audio Track, Drum Program, or Insert slot.
+3. Copy the **`DLKRaw - VST - SubBloom`** folder into **`VST2 Plugins`** on your MPC SD card, USB drive, or internal SSD.
+4. Restart your MPC and load **SubBloom** (under **DLKRaw** in *External Plugins*) on any Audio Track, Drum Program, or Insert slot.
 
 ## Controls
 
