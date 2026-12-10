@@ -329,7 +329,7 @@ private:
     static mpc::PluginInfo makeInfo()
     {
         mpc::PluginInfo info;
-        info.name = "SubBloom"; info.vendor = "DLK"; info.uniqueId = MPC_FOURCC('D', 'l', 'o', 'S');
+        info.name = "SubBloom"; info.vendor = "DLKRaw"; info.uniqueId = MPC_FOURCC('D', 'l', 'o', 'S');
         info.version = 1000; info.isInstrument = false; info.numInputs = 2; info.numOutputs = 2;
         return info;
     }
