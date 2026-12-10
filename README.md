@@ -1,31 +1,33 @@
 ﻿# SubBloom — Octave Subharmonic Generator for Akai MPC
 
-**SubBloom** is a standalone VST2 subharmonic effect plugin designed for **Akai MPC** hardware (MPC Live, MPC Live II, MPC One, MPC One+, MPC X, MPC Key 61, MPC Key 37).
+**SubBloom** is a standalone VST2 subharmonic effect plugin built for **Akai MPC** hardware (MPC Live, MPC Live II, MPC One, MPC One+, MPC X, MPC Key 61, MPC Key 37, Force, MPC Live III, MPC XL).
 
-It tracks incoming bass frequencies in real time and synthesizes a phase-locked sub-octave (`-1 Oct` or `-2 Oct`) with a dual-waveform oscilloscope on the touchscreen.
+It tracks incoming low-end frequencies in real time and synthesizes phase-locked sub-octaves (**`-1 Oct`**, **`-2 Oct`**, or **`BOTH`** simultaneously) with a live 64-column dual-waveform oscilloscope on the touchscreen.
 
 ![SubBloom on Akai MPC](image1.jpg)
 
 ## Features
-- **Live Dual Oscilloscope:** Visualizes both the dry bass input (`SOURCE`) and the synthesized sub-octave (`SUB`).
-- **Sub-Octave Synthesis:** Switchable `-1 Oct` (half frequency) and `-2 Oct` (quarter frequency) modes.
-- **Low-End Mixing:** Dedicated **Source** tracking filter, **Sub Level**, **Original** dry blend, and **Output** gain.
-- **Standalone MPC Support:** Ships with both `arm32` and `arm64` binaries plus full Q-Link mapping.
+- **Live 64-Column Dual Oscilloscope:** Visualizes both the incoming dry bass waveform (`SOURCE`) and the synthesized subharmonic (`SUB`) in real time with dynamic frequency readouts.
+- **3 Sub-Octave Modes:** Switchable **`-1 Oct`** (half frequency), **`-2 Oct`** (quarter frequency), and **`BOTH`** (simultaneous 1-octave + 2-octave subharmonic layering).
+- **Phase-Locked Low-End Engine:** Zero-crossing frequency tracking with Biquad low-pass isolation for clean, punchy sub-bass without muddiness.
+- **Full Hardware Integration:** Includes both `arm32` and `arm64` binaries, touchscreen `< >` octave selector arrows, and Q-Link mapping.
 
 ## Installation (Akai MPC Standalone)
+
+> **Requirement:** MPC OS **3.10.1** or later with **External Plugin Support** enabled (`Preferences → Enhancements (Beta) → Enable Enhancements` & `External Plugin Support`).
 
 1. Download **`subbloom-1.0.0-mpc.zip`** from the **[Releases](https://github.com)** page.
 2. Extract the archive on your computer.
 3. Copy the **`DLK - VST - SubBloom`** folder into **`VST2 Plugins`** on your MPC SD card, USB drive, or internal SSD.
-4. Restart your MPC and load **SubBloom** (under **DLK**) on any Audio Track or Insert slot.
+4. Restart your MPC and load **SubBloom** (under **DLK** in *External Plugins*) on any Audio Track, Drum Program, or Insert slot.
 
 ## Controls
 
-- **Source (`40 Hz – 200 Hz`):** Low-pass tracking filter for isolating the bass fundamental.
-- **Sub Level:** Volume of the generated subharmonic signal.
-- **Sub Octave:** Selects `-1 Oct` or `-2 Oct` sub-octave division.
-- **Original:** Dry input mix level.
-- **Output (`-24 dB` to `+6 dB`):** Master output trim.
+- **Source (`50 Hz – 300 Hz`):** Low-pass tracking filter frequency for isolating the bass fundamental (default: `90 Hz`).
+- **Sub Level (`0% – 100%`):** Output volume of the generated subharmonic signal.
+- **Sub Octave (`-1 Oct` / `-2 Oct` / `BOTH`):** Selects 1-octave down, 2-octaves down, or dual-octave layering.
+- **Original (`0% – 100%`):** Dry input signal mix level.
+- **Output (`-12.0 dB` to `+12.0 dB`):** Master output gain trim.
 
 ## Building from Source
 
