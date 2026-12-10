@@ -1,0 +1,12 @@
+{
+  "name": "SubBloom",
+  "manufacturer": "DLK",
+  "uid": "DloS",
+  "version": "1.0.0",
+  "kind": "effect",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "description": "Subharmonic synthesizer: tracks bass note and adds -1 / -2 octave sub",
+  "file32": "VST/subbloom-arm32.so",
+  "file64": "VST/subbloom-arm64.so"
+}
