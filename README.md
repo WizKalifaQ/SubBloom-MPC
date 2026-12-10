@@ -29,7 +29,7 @@ It tracks incoming bass frequencies in real time and synthesizes a phase-locked 
 
 ## Building from Source
 
-Built with [mpc-plugin-builder-sdk](https://github.com):
+Built using the official **Akai Professional MPC Plugin SDK** (`mpc-plugin-builder-sdk`):
 
 ```sh
 python tools/build.py plugins/SubBloom
@@ -38,5 +38,5 @@ python tools/package.py plugins/SubBloom
 
 ## Credits & License
 
-- Built with [mpc-plugin-builder-sdk](https://github.com) (MIT License).
-- **SubBloom** is released under the MIT License — see [LICENSE](LICENSE).
+- Built with **Akai Professional MPC Plugin SDK**.
+- **SubBloom** is original open-source software released under the **MIT License** — see [LICENSE](LICENSE).
