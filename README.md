@@ -3,6 +3,7 @@
 **SubBloom** is a native VST2 subharmonic synthesizer/effect plugin built for standalone **Akai MPC** hardware (MPC Live, MPC Live II, MPC One, MPC One+, MPC X, MPC Key 61, MPC Key 37).
 
 It tracks the incoming low-end frequency in real time and generates a phase-locked sub-octave harmonic (-1 Oct or -2 Oct) with a live dual-waveform oscilloscope display (SOURCE vs SUB).
+![SubBloom on Akai MPC](image1.jpg)
 
 ---
 
