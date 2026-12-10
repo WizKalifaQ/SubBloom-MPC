@@ -36,6 +36,7 @@ python tools/build.py plugins/SubBloom
 python tools/package.py plugins/SubBloom
 ```
 
-## License
+## Credits & License
 
-MIT License — see [LICENSE](LICENSE).
+- Built with [mpc-plugin-builder-sdk](https://github.com) (MIT License).
+- **SubBloom** is released under the MIT License — see [LICENSE](LICENSE).
